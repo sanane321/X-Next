@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@variant dark (.dark &);
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-electric: #0012FF;
+  --color-neon: #00FF00;
+  --color-electric-dark: #000EAF;
+  --color-electric-light: #4D64FF;
+
+  /* Redefine global light theme colors to be a premium, sophisticated dimmer light mode (concrete, matte silver, charcoal and slate-steel elements) */
+  --color-white: #eaeef3;                      /* Muted matte silver-grey for sidebars, cards, and floating panels */
+  --color-gray-50: #dee3e8;                    /* Intermediate slightly darker grey */
+  --color-gray-100: #d0d6dd;                   /* Standard body backdrop to make the base screen background darker */
+  --color-gray-150: #bdc3cb;                   /* Distinct modern thin lines */
+  --color-gray-200: #a7adb5;                   /* High visibility borders */
+  --color-gray-250: #939aa2;
+  --color-gray-300: #7f868e;
+  
+  --color-gray-400: #4d5562;                   /* Bold text & dark sub-headers */
+  --color-gray-500: #3a414d;                   /* Secondary text */
+  --color-gray-600: #2a303b;                   /* Active body copy */
+  --color-gray-700: #1f242e;                   /* Accent headings */
+  --color-gray-800: #151a24;                   /* Main body text */
+  --color-gray-900: #0a0d14;                   /* Ultra-deep charcoal heavy headings */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
